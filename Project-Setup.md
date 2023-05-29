@@ -19,6 +19,7 @@ Here's the link to the [full erlang plugin github](https://github.com/asdf-vm/as
 Now you'll add the Elixir plugin and then install the latest Elixir version
 
 `asdf plugin-add elixir https://github.com/asdf-vm/asdf-elixir.git`
+
 `asdf install elixir latest`
 
 And here's a link to the [elixir plugin page](https://github.com/asdf-vm/asdf-elixir) just in case.
@@ -35,6 +36,7 @@ Now run `mix deps.get` to install project dependencies.  If this is your first e
 Almost ready to run the project, but you'll need to add a few secrets to your environment:
 
 `export PUBOT_GUILD_ID=#####`
+
 `export PUBOT_TOKEN=#####`
 
 or add to your .zshrc (or equivalent if using a different shell) file to persist between terminal sessions
